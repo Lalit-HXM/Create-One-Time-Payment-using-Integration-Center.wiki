@@ -14,9 +14,11 @@ First Create Absence type in EC Time off for an Employee.
 We can see Absence is Approved for an Employee.
 > <img width="452" alt="Approved" src="https://user-images.githubusercontent.com/124659595/217181913-b07154c9-eab6-4a91-823c-54b385c34f42.png">
 
-Access Integration Center: Log into Employee Central and navigate to the Integration Center.
-Click on “My Integrations"
-On the top Right hand side click on Create
+## Access Integration Center: Log into Employee Central and navigate to the Integration Center.
+1. Click on “My Integrations"
+> <img width="452" alt="IntegrationCenter" src="https://user-images.githubusercontent.com/124659595/217182891-2ce05c94-2a55-44f3-ab4a-7c83743b0dd5.png">
+
+2. On the top Right hand side click on Create
 Select “More Integration Types”
 Select the Triggered Type as “Scheduled”, Source type as “SuccessFactors”, Destination Type as “SuccessFactors” and Format as “OData V2”. Click on Crea
 Search for Entity Employee time and Select Employee time and Click on Select
